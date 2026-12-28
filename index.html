@@ -1,25 +1,36 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Weather App</title>
-  <link rel="stylesheet" href="style.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather App</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-  <div class="container">
-    <h1>Weather App</h1>
+    <header>
+        <h1>Weather Forecast</h1>
+        <p>Check the weather in your city</p>
+    </header>
 
-    <input type="text" id="cityInput" placeholder="Enter city">
+    <main>
+        <div class="container">
+            <h2>Weather App</h2>
 
-    <button onclick="getWeather()">
-      Search
-    </button>
+            <input type="text" id="cityInput" placeholder="Enter city name">
 
-    <div id="weatherResult"></div>
-  </div>
+            <button onclick="getWeather()">Search</button>
 
-  <script src="script.js"></script>
+            <div id="weatherResult"></div>
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Weather App. All rights reserved.</p>
+    </footer>
+
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="script.js"></script>
+
 </body>
 </html>
